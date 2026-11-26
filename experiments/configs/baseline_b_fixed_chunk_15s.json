@@ -1,0 +1,12 @@
+{
+  "config_name": "baseline_b_fixed_chunk_15s",
+  "baseline_type": "fixed_chunk",
+  "model_name": "base",
+  "language": null,
+  "chunk_duration": 15.0,
+  "overlap": 0.0,
+  "word_timestamps": false,
+  "temperature": [0.0, 0.2, 0.4, 0.6, 0.8, 1.0],
+  "condition_on_previous_text": false,
+  "description": "Baseline B: 15-second fixed-chunk Whisper transcription with boundary deduplication"
+}

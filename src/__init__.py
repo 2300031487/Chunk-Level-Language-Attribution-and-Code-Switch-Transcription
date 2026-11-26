@@ -1,0 +1,2 @@
+"""Whisper baseline transcription package."""
+

@@ -1,0 +1,12 @@
+{
+  "config_name": "baseline_d_word_level",
+  "baseline_type": "word_level",
+  "model_name": "base",
+  "language": null,
+  "chunk_duration": null,
+  "overlap": 0.0,
+  "word_timestamps": true,
+  "temperature": [0.0, 0.2, 0.4, 0.6, 0.8, 1.0],
+  "condition_on_previous_text": false,
+  "description": "Baseline D: Stage 2 Word-level transcription with DTW acoustic timestamps"
+}

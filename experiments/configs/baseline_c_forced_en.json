@@ -1,0 +1,12 @@
+{
+  "config_name": "baseline_c_forced_en",
+  "baseline_type": "forced_language",
+  "model_name": "base",
+  "language": "en",
+  "chunk_duration": null,
+  "overlap": 0.0,
+  "word_timestamps": false,
+  "temperature": [0.0, 0.2, 0.4, 0.6, 0.8, 1.0],
+  "condition_on_previous_text": false,
+  "description": "Baseline C: Forced English Whisper transcription"
+}

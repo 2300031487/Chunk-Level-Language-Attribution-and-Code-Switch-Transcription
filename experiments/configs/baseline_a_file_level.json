@@ -1,0 +1,12 @@
+{
+  "config_name": "baseline_a_file_level",
+  "baseline_type": "file_level",
+  "model_name": "base",
+  "language": null,
+  "chunk_duration": null,
+  "overlap": 0.0,
+  "word_timestamps": false,
+  "temperature": [0.0, 0.2, 0.4, 0.6, 0.8, 1.0],
+  "condition_on_previous_text": false,
+  "description": "Baseline A: File-level Whisper transcription without chunking"
+}

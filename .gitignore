@@ -1,0 +1,116 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Dataset and audio
+dataset/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Generated experiment outputs
+outputs/
+experiments/*/artifacts/
+*.log
+
+# Annotation data (review before publishing)
+annotations/
+
+# Temporary files
+scratch/
+temp_*.txt
+debug.txt
+test_sec*
+
+# Generated reports and documents
+final_report/*.pdf
+final_report/*.docx
+output_report/*.pdf
+output_report/*.docx
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private report documents
+final_report/*.docx
+final_report/*.pdf
+final_report/Evidence_Register_Team17.md
+final_report/Final_Compliance_Checklist_Team17.md
+final_report/Unresolved_Items_List_Team17.md
+
+# Experiment output containing possible transcripts/results
+fresh_inference_result.json
+extracted_bharath_docx.txt
+
+# Teammate's report draft
+Capstone_Chapters_5_and_6.docx
+
+# Experiment logs and derived results
+experiments/logs/
+experiments/results/
+
+# Generated report documents
+output_report/*.docx
+output_report/*.pdf
+output_report/Report_Requirement_Traceability.xlsx
+
+# Private report review documents
+output_report/Missing_Information_Checklist.md
+output_report/Formatting_Validation_Report.md
+output_report/Report_Validation_Summary.md
+output_report/Semester_Status_Correction_Summary.md
+output_report/Targeted_Scope_Correction_Summary.md
+
+# Experiment logs and dataset-derived results
+experiments/logs/
+experiments/results/
+
+# Temporary root-level debugging and report verification scripts
+/debug.py
+/debug_asr_collapse.py
+/audit_and_fix.py
+/inspect_word_sec.py
+/test_api.py
+/test_api_save.py
+/test_full_page_numbers.py
+/test_patch.py
+/test_sec.py
+/test_sec2.py
+/test_word_fix.py
+/verify_asr_fix.py
+/verify_revised_pdf.py
